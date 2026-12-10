@@ -1,6 +1,6 @@
 module github.com/agntcy/dir-mcp/tests/e2e
 
-go 1.27.1
+go 1.27.5
 
 replace github.com/agntcy/dir-mcp => ../..
 
