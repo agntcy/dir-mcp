@@ -117,12 +117,13 @@
     },
     {
       "matchDepNames": ["aquasecurity/trivy-action"],
+      "overrideDatasource": "github-releases",
       "allowedVersions": "/^v/",
       "description": [
-        "aquasecurity/trivy-action publishes duplicate tags for the same release, e.g. both v0.35.0 and 0.35.0.",
-        "The bare, non-'v'-prefixed tag breaks Renovate's github-tags lookup (no-result error).",
-        "Restrict Renovate to only consider 'v'-prefixed tags for this action.",
-        "allowedVersions is used instead of extractVersion, which strips the 'v' and no longer matches the current 'v'-prefixed pin."
+        "aquasecurity/trivy-action publishes duplicate tags for the same release, e.g. both v0.35.0 and 0.35.0, and some of them are annotated tags.",
+        "Renovate's github-tags lookup fails on this with a no-result error.",
+        "Look versions up from GitHub releases instead, which only list the 'v'-prefixed release tags.",
+        "allowedVersions additionally restricts Renovate to 'v'-prefixed versions."
       ]
     }
   ],
