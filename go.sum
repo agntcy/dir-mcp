@@ -224,8 +224,8 @@ github.com/agntcy/dir/server v1.9.2 h1:0LiV7nRmJ/hxexYfGY2cJYhMxtGoUQyMrQnyaqTCu
 github.com/agntcy/dir/server v1.9.2/go.mod h1:AoQo/3Hee8uLTB1xLamm6Wp2LxBArMgoas3ZwRc8K3g=
 github.com/agntcy/dir/utils v1.9.2 h1:tajTflFXkaOvgwnt14PoK2qUBLa4ji1UO7dBLsgiSgs=
 github.com/agntcy/dir/utils v1.9.2/go.mod h1:rKeYiJ+ORLGIE4LkMhcmOo4HN3emKjAwtcENxbQnWns=
-github.com/agntcy/oasf-sdk/pkg v1.3.1-0.20260910081500-f0c6172a010a h1:PmcWcS60Q3QBRiAFlWMyUKTMLpVd7BbLtJ3tyfpJgK4=
-github.com/agntcy/oasf-sdk/pkg v1.3.1-0.20260910081500-f0c6172a010a/go.mod h1:yKdXbsWbDhZ7lmc7zsd/VJSjYIbFsoSTWSnhTxdAOzU=
+github.com/agntcy/oasf-sdk/pkg v1.3.1-0.20261126120140-0d399bf53757 h1:bpUFBvvLLc0gp/kzxjR3Z5FHt3XKbl8hidNhnyGx/Vo=
+github.com/agntcy/oasf-sdk/pkg v1.3.1-0.20261126120140-0d399bf53757/go.mod h1:LrKel78ZHtRSoXLzBJgBJoMQYAHxBDGqyB1zQmy8hvA=
 github.com/alecthomas/chroma v0.10.0 h1:7XDcGkCQopCNKjZHfYrNLraA+M7e0fMiJ/Mfikbfjek=
 github.com/alecthomas/chroma v0.10.0/go.mod h1:jtJATyUxlIORhUOFNA9NZDWGAQ8wpxQQqNSB4rjA/1s=
 github.com/alexbrainman/sspi v0.0.0-20250919150558-7d374ff0d59e h1:4dAU9FXIyQktpoUAgOJK3OTFc/xug0PCXYCqU0FgDKI=

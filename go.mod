@@ -7,7 +7,7 @@ require (
 	github.com/agntcy/dir/cli v1.9.2
 	github.com/agntcy/dir/client v1.9.2
 	github.com/agntcy/dir/utils v1.9.2
-	github.com/agntcy/oasf-sdk/pkg v1.3.1-0.20260910081500-f0c6172a010a
+	github.com/agntcy/oasf-sdk/pkg v1.3.1-0.20261126120140-0d399bf53757
 	github.com/modelcontextprotocol/go-sdk v1.6.1
 	github.com/stretchr/testify v1.12.1
 	google.golang.org/protobuf v1.36.12
