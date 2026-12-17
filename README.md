@@ -19,7 +19,35 @@ The server runs via the `dirctl` CLI and connects AI assistants and IDEs to Dire
 - Start an embedded local Directory daemon automatically when the configured server is local (disable with `DIR_MCP_DAEMON=false`)
 - Run guided workflows via MCP prompts (create, validate, search, and more)
 
-See [docs/directory-mcp.md](docs/directory-mcp.md) for full documentation — tools, prompts, setup, configuration, and usage.
+## Getting Started
+
+Requires Node.js 18+. The first start downloads the `dir-mcp` and `dirctl` binaries.
+
+**Claude Code** (plugin with MCP server and skills):
+
+```bash
+claude plugin marketplace add https://github.com/agntcy/dir-mcp
+claude plugin install agntcy-dir@agntcy-dir-mcp
+```
+
+**Cursor:** open the Plugins panel, add `github.com/agntcy/dir-mcp` as a marketplace, and install `agntcy-dir`.
+
+**MCP server only** (no plugin):
+
+```bash
+claude mcp add agntcy-dir -- npx -y @agntcy/dir-mcp   # Claude Code
+codex mcp add agntcy-dir -- npx -y @agntcy/dir-mcp    # Codex CLI
+```
+
+or add this to the client's MCP config (`mcp.json`; VS Code uses `servers` instead of `mcpServers`):
+
+```json
+{ "mcpServers": { "agntcy-dir": { "command": "npx", "args": ["-y", "@agntcy/dir-mcp"] } } }
+```
+
+By default, a local Directory daemon starts automatically, with no setup. For a remote Directory, ask your assistant to "configure dir-mcp", or see [Environment Variables](docs/directory-mcp.md#environment-variables).
+
+See [docs/directory-mcp.md](docs/directory-mcp.md) for tools, prompts, and configuration.
 
 ## Contributing
 
